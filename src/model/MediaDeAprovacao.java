@@ -15,7 +15,7 @@ public class MediaDeAprovacao {
     public void solicitarDados(){
         Scanner leitor = new Scanner(System.in);
 
-        System.out.print("Por favor, digite o nome do aluno: ");
+        System.out.print("Por favor, digite o nome do(a) aluno(a): ");
         nomeDoAluno = leitor.nextLine();
 
         System.out.print("Digite a primeira nota: ");
@@ -44,7 +44,7 @@ public class MediaDeAprovacao {
     public void mostrarResultados(){
         String mediaFinalDuasCasas = String.format("%.2f", mediaFinal);
 
-        System.out.println("Média do aluno " + nomeDoAluno + ": " + mediaFinalDuasCasas);
+        System.out.println("Média do(a) aluno(a) " + nomeDoAluno + ": " + mediaFinalDuasCasas);
 
         if (mediaFinal >= 5){
             System.out.println("Resultado: O(A) aluno(a) " + nomeDoAluno + " está aprovado(a)!");
