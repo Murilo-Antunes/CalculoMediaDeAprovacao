@@ -46,8 +46,10 @@ public class Aluno {
 
         if (mediaFinal >= 5){
             System.out.println("Resultado: O(A) aluno(a) " + nomeDoAluno + " está aprovado(a)!");
-        } else{
+        } else if(mediaFinal < 4){
             System.out.println("Resultado: O(A) aluno(a) " + nomeDoAluno + " está reprovado(a)!");
+        } else{
+            System.out.println("Resultado: O(A) aluno(a) " + nomeDoAluno + " está em recuperação!");
         }
     }
 }
