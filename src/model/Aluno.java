@@ -2,15 +2,13 @@ package model;
 
 import java.util.Scanner;
 
-public class MediaDeAprovacao {
+public class Aluno {
     double nota1;
     double nota2;
     double nota3;
     double nota4;
     String nomeDoAluno;
     double mediaFinal;
-
-
 
     public void solicitarDados(){
         Scanner leitor = new Scanner(System.in);
