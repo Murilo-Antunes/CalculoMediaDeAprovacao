@@ -48,9 +48,7 @@ public class MediaDeAprovacao {
 
         if (mediaFinal >= 5){
             System.out.println("Resultado: O(A) aluno(a) " + nomeDoAluno + " está aprovado(a)!");
-        }
-
-        else{
+        } else{
             System.out.println("Resultado: O(A) aluno(a) " + nomeDoAluno + " está reprovado(a)!");
         }
     }
